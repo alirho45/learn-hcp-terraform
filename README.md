@@ -1,3 +1,6 @@
+***
+Hands-on work through HashiCorp's Terraform Associate learning path (IaC fundamentals, providers, state management). Exam not yet completed.
+***
 This is a template repository used in the [Get Started with HCP Terraform tutorial collection](https://developer.hashicorp.com/terraform/tutorials/cloud-get-started)
 
 This repository contains the following files:
